@@ -1,15 +1,3 @@
-# React Redux DOCUMENTATION 변역 및 STUDY.md
-
----
-이 Gist Page 를 통해 [React Reduxt DOCUMENTATION](http://redux.js.org/) 을 번역하고, 공부하려고 합니다.
-
-번역과정은 모든 문서 내용을 그대로 번역한다기 보다는 개인적인 공부에 필요한 내용을 정리하는 방식으로 진행 할 것 입니다. 
-
-또한, 각 페이지의 끝부분에는 개인적으로 정리한 내용을 덧붙이도록 하겠습니다. FeedBack 을 주면 감사..^^
-
-저와 같이 Redux 의 어려움을 느낀 사람들에게 도움이 될 수 있다면 좋겠습니다. 
-
----
 
 **_[Redux Page - 1. Read Me](http://redux.js.org/)_**
 
