@@ -1,5 +1,5 @@
 ---
-이 Gist Page 를 통해 [React Reduxt DOCUMENTATION](http://redux.js.org/) 을 번역하고, 공부하려고 합니다.
+이 Wiki 를 통해 [React Reduxt DOCUMENTATION](http://redux.js.org/) 을 번역하고, 공부하려고 합니다.
 
 번역과정은 모든 문서 내용을 그대로 번역한다기 보다는 개인적인 공부에 필요한 내용을 정리하는 방식으로 진행 할 것 입니다. 
 
